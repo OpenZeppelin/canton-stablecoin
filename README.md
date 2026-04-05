@@ -86,4 +86,3 @@ For AI-assisted development with Claude Code or Codex, see [daml-skills](https:/
 - [docs/stablecoin/SCOPE.md](docs/stablecoin/SCOPE.md) -- scope, omitted MakerDAO features, architectural decisions
 - [docs/stablecoin/PLAN.md](docs/stablecoin/PLAN.md) -- templates, choices, security invariants, test plan
 - [docs/stablecoin/AUDIT.md](docs/stablecoin/AUDIT.md) -- verification report (14 proofs, 5 property tests, 3 findings)
-
