@@ -1,0 +1,5 @@
+packages:
+  - ./simple-token
+  - ./simple-token-test
+  - ./stablecoin
+  - ./stablecoin-test
